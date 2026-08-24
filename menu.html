@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú - Burger House</title>
+<style>
+  :root {
+    --rojo: #b3121a;
+    --rojo-oscuro: #7a0c12;
+    --amarillo: #f4b400;
+    --crema: #fff8ee;
+    --marron: #3e2313;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--crema);
+    color: var(--marron);
+    padding-bottom: 40px;
+  }
+  header {
+    background: linear-gradient(135deg, var(--rojo), var(--rojo-oscuro));
+    color: white;
+    text-align: center;
+    padding: 40px 20px 30px;
+    border-bottom: 6px solid var(--amarillo);
+  }
+  header h1 {
+    font-size: 2.4em;
+    letter-spacing: 1px;
+  }
+  header p {
+    margin-top: 8px;
+    font-size: 1.1em;
+    opacity: 0.9;
+  }
+  .contenido {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  .categoria {
+    margin-top: 35px;
+  }
+  .categoria h2 {
+    color: var(--rojo);
+    border-bottom: 3px solid var(--amarillo);
+    display: inline-block;
+    padding-bottom: 4px;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+  }
+  .item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    background: white;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  }
+  .item-info h3 {
+    font-size: 1.1em;
+    color: var(--marron);
+  }
+  .item-info p {
+    font-size: 0.9em;
+    color: #6b5a4a;
+    margin-top: 4px;
+  }
+  .precio {
+    font-weight: bold;
+    color: var(--rojo-oscuro);
+    font-size: 1.1em;
+    white-space: nowrap;
+    margin-left: 12px;
+  }
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #8a7666;
+    font-size: 0.9em;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🍔 Burger House</h1>
+  <p>Hamburguesas artesanales al mejor estilo</p>
+</header>
+
+<div class="contenido">
+
+  <div class="categoria">
+    <h2>Hamburguesas</h2>
+    <div class="item">
+      <div class="item-info">
+        <h3>Clásica</h3>
+        <p>Carne 150g, queso cheddar, lechuga, tomate y salsa especial</p>
+      </div>
+      <div class="precio">$4.50</div>
+    </div>
+    <div class="item">
+      <div class="item-info">
+        <h3>Doble Bacon</h3>
+        <p>Doble carne, bacon crocante, queso cheddar y cebolla caramelizada</p>
+      </div>
+      <div class="precio">$6.50</div>
+    </div>
+    <div class="item">
+      <div class="item-info">
+        <h3>BBQ Especial</h3>
+        <p>Carne 150g, aros de cebolla, salsa BBQ y queso ahumado</p>
+      </div>
+      <div class="precio">$5.80</div>
+    </div>
+    <div class="item">
+      <div class="item-info">
+        <h3>Vegetariana</h3>
+        <p>Medallón de vegetales, aguacate, lechuga y mayonesa de ajo</p>
+      </div>
+      <div class="precio">$5.00</div>
+    </div>
+  </div>
+
+  <div class="categoria">
+    <h2>Acompañamientos</h2>
+    <div class="item">
+      <div class="item-info">
+        <h3>Papas Fritas</h3>
+        <p>Porción clásica con sal marina</p>
+      </div>
+      <div class="precio">$2.00</div>
+    </div>
+    <div class="item">
+      <div class="item-info">
+        <h3>Aros de Cebolla</h3>
+        <p>Crocantes, servidos con salsa ranch</p>
+      </div>
+      <div class="precio">$2.50</div>
+    </div>
+  </div>
+
+  <div class="categoria">
+    <h2>Bebidas</h2>
+    <div class="item">
+      <div class="item-info">
+        <h3>Gaseosa</h3>
+        <p>350ml (varios sabores)</p>
+      </div>
+      <div class="precio">$1.50</div>
+    </div>
+    <div class="item">
+      <div class="item-info">
+        <h3>Malteada</h3>
+        <p>Chocolate, vainilla o fresa</p>
+      </div>
+      <div class="precio">$3.00</div>
+    </div>
+  </div>
+
+  <div class="categoria">
+    <h2>Postres</h2>
+    <div class="item">
+      <div class="item-info">
+        <h3>Brownie con helado</h3>
+        <p>Brownie tibio con bola de helado de vainilla</p>
+      </div>
+      <div class="precio">$3.20</div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>📍 Tu dirección aquí · 📞 Tu teléfono aquí</p>
+  <p>Gracias por tu preferencia 🍔</p>
+</footer>
+
+</body>
+</html>
